@@ -1,0 +1,12 @@
+{
+  "domain": "sharkiq_extended",
+  "name": "Shark IQ Extended",
+  "codeowners": ["@clippy-ai-dev"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/clippy-ai-dev/ha-sharkiq-extended",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/clippy-ai-dev/ha-sharkiq-extended/issues",
+  "requirements": ["sharkiq==1.1.0"],
+  "version": "0.1.0"
+}

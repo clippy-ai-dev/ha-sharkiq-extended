@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shark IQ Extended",
+        "description": "Enter your SharkClean account credentials.",
+        "data": {
+          "username": "Email",
+          "password": "Password",
+          "europe": "European account"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Shark/Ayla API",
+      "invalid_auth": "Invalid email or password",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This account is already configured"
+    }
+  },
+  "exceptions": {
+    "invalid_room": {
+      "message": "Room '{room}' not found. Available rooms: {available}"
+    }
+  },
+  "services": {
+    "clean_rooms": {
+      "name": "Clean rooms",
+      "description": "Start cleaning specific rooms.",
+      "fields": {
+        "rooms": {
+          "name": "Rooms",
+          "description": "List of room names to clean (as they appear in the Shark app)."
+        },
+        "clean_type": {
+          "name": "Clean type",
+          "description": "Type of cleaning: dry (vacuum only) or wet (mop).",
+          "default": "dry"
+        },
+        "passes": {
+          "name": "Passes",
+          "description": "Number of cleaning passes.",
+          "default": 1
+        }
+      }
+    },
+    "set_flow_mode": {
+      "name": "Set flow mode",
+      "description": "Set the water flow level for mopping.",
+      "fields": {
+        "flow_level": {
+          "name": "Flow level",
+          "description": "Water flow: 0=off, 1=low, 2=medium, 3=high."
+        }
+      }
+    }
+  }
+}
